@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liogan — liogan-vexlab</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-page: #eef6ff;
+      --bg-card: #fffdf7;
+      --border-soft: #dbeafe;
+      --text-main: #1e293b;
+      --accent-amber: #f59e0b;
+      --accent-sky: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      font-family: "Plus Jakarta Sans", sans-serif;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 2px solid var(--border-soft);
+      border-radius: 24px;
+      padding: 1.75rem;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .avatar-box {
+      width: 104px;
+      height: 104px;
+      border-radius: 999px;
+      border: 3px solid var(--accent-amber);
+      background-color: #fef3c7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Fredoka", sans-serif;
+      font-size: 2rem;
+      color: var(--text-main);
+    }
+
+    .handle {
+      display: inline-block;
+      margin-top: 0.35rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background-color: #e0f2fe;
+      border: 1.5px solid var(--accent-sky);
+      color: var(--text-main);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.85rem;
+    }
+
+    .bio {
+      margin: 0.9rem 0 0;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <!-- Bloc 1 & 2 : Bannière profil et identité Pop Cat -->
+    <section class="card hero">
+      <div class="avatar-box">
+        <!-- Place ton image Pop Cat dans le dossier du projet et nomme-la popcat.png -->
+        <img src="popcat.png" alt="Avatar Pop Cat de Liogan" />
+      </div>
+      <div>
+        <h1>Liogan</h1>
+        <span class="handle">@liogan-vexlab</span>
+        <p class="bio">
+          Liogan — Créateur de projets débutant, curieux et passionné. J'explore, j'apprends et je partage mes créations personnelles avec tout le monde.
+        </p>
+      </div>
+    </section>
+
+    <!-- Bloc 3 : Liens et contact (prochain bloc) -->
+
+    <!-- Bloc 4 : Activité et statistiques (bloc suivant) -->
+  </main>
+</body>
+</html>
