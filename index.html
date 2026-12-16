@@ -97,14 +97,86 @@
       margin: 0.9rem 0 0;
       line-height: 1.6;
     }
+
+    .section-title {
+      margin: 0 0 0.85rem;
+      font-family: "Fredoka", sans-serif;
+      font-size: 1.3rem;
+      color: var(--text-main);
+    }
+
+    .links-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 0.25rem;
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.65rem 1.1rem;
+      border-radius: 14px;
+      border: 2px solid var(--border-soft);
+      background-color: #ffffff;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .btn-link:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-sky);
+      background-color: #f0f9ff;
+    }
+
+    .btn-link.primary {
+      background-color: #fef3c7;
+      border-color: var(--accent-amber);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.85rem;
+    }
+
+    .stat-box {
+      background-color: #ffffff;
+      border: 2px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 1rem;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 0.85rem;
+      color: #475569;
+      margin-bottom: 0.35rem;
+    }
+
+    .stat-value {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .activity-note {
+      margin: 0.9rem 0 0;
+      font-size: 0.92rem;
+      line-height: 1.55;
+      color: #334155;
+    }
   </style>
 </head>
 <body>
   <main class="container">
-    <!-- Bloc 1 & 2 : Bannière profil et identité Pop Cat -->
     <section class="card hero">
       <div class="avatar-box">
-        <!-- Place ton image Pop Cat dans le dossier du projet et nomme-la popcat.png -->
         <img src="popcat.png" alt="Avatar Pop Cat de Liogan" />
       </div>
       <div>
@@ -116,11 +188,8 @@
       </div>
     </section>
 
-    <!-- Bloc 3 : Liens et contact -->
     <section class="card">
-      <h2 style="margin: 0 0 0.5rem; font-family: 'Fredoka', sans-serif; font-size: 1.3rem;">
-        Me retrouver
-      </h2>
+      <h2 class="section-title">Me retrouver</h2>
       <div class="links-grid">
         <a class="btn-link primary" href="https://github.com/liogan-vexlab" target="_blank" rel="noopener noreferrer">
           GitHub
@@ -134,7 +203,6 @@
       </div>
     </section>
 
-<!-- Bloc 4 : Activité et statistiques -->
     <section class="card">
       <h2 class="section-title">Activité & repères</h2>
       <div class="stats-grid">
@@ -155,6 +223,7 @@
         Retrouve mes dépôts et mes expériences au fil de l'eau sur mon profil GitHub
         <strong>liogan-vexlab</strong>.
       </p>
-    </section>  </main>
+    </section>
+  </main>
 </body>
 </html>
